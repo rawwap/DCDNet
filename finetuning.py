@@ -206,7 +206,7 @@ def main():
  
     FSSDataset.initialize(img_size=400, datapath=args.data_root)
     train_dataset = args.dataset+'ifa'
-    trainloader = FSSDataset.build_dataloader(train_dataset, args.batch_size, 4, '0', 'val', args.shot)
+    trainloader = FSSDataset.build_dataloader(train_dataset, args.batch_size, 4, '0', 'test', args.shot)
     FSSDataset.initialize(img_size=400, datapath=args.data_root)
     testloader = FSSDataset.build_dataloader(args.dataset, args.batch_size, 4, '0', 'test', args.shot)
 

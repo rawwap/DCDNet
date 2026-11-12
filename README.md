@@ -120,17 +120,17 @@ Here is an example on ISIC dataset:
 
 First, you need to train a model on the source dataset:
 ```
-python train.py --data-root ./dataset --dataset isic --cuda 0
+python train.py --data-root ./dataset --dataset fss --cuda 0
 ```
 
 Then, you need to fine-tuning the trained model on the target dataset:
 ```
-python finetuning.py  --data-root ./dataset --dataset isic --cuda 0
+python finetuning.py  --data-root ./dataset --dataset fss --cuda 0
 ```
 
 You can use our trained models for evaluation directly:
 ```
-python test.py --data-root ./dataset --dataset isic --cuda 0
+python test.py --data-root ./dataset --dataset fss --cuda 0
 ```
 
 Please note that the performances may flutuate within a small range because of differnet batch-sizes, seeds, devices, and environments.

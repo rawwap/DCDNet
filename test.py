@@ -48,7 +48,7 @@ def parse_args():
     parser.add_argument('--episode',
                         type=int,
                         default=48000,
-                        total='Total number of training episodes')
+                        help='Total number of training episodes')
     parser.add_argument('--snapshot',
                         type=int,
                         default=1200,
